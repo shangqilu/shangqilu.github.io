@@ -56,7 +56,7 @@ In publications marked with `**`, authors are ordered alphabetically, as is a co
 
 <div class="pub-item">
   <div class="pub-authors">Binhong Li, Xiao Yan, and <strong>Shangqi Lu</strong><sup>#</sup>.</div>
-  <div class="pub-title"><a href="http://shangqilu.github.io/files/mypapers/sigmod26.pdf">Fast-Convergent Proximity Graphs for Approximate Nearest Neighbor Search.</a></div>
+  <div class="pub-title"><a href="http://shangqilu.github.io/files/mypapers/sigmod26.pdf">Fast-Convergent Proximity Graphs for Approximate Nearest Neighbor Search.</a> <a href="https://github.com/Binglbh/Fast-Convergent-Proximity-Graphs-for-Approximate-Nearest-Neighbor-Search">[code]</a></div>
   <div class="pub-venue">Proceedings of ACM Conference on Management of Data (SIGMOD), 2026.</div>
 </div>
 
