@@ -43,6 +43,12 @@ If you are interested in joining my group, please [email me](mailto:shangqilu@hk
 In publications marked with `**`, authors are ordered alphabetically, as is a convention of theory papers. "#" indicates the corresponding author.
 
 <div class="pub-item">
+  <div class="pub-authors">Kaijie Zhang, Junhao Gan, and <strong>Shangqi Lu</strong><sup>#</sup>.</div>
+  <div class="pub-title">Independent Overlap-Aware Sampling on Interval Data.</div>
+  <div class="pub-venue">To appear in Proceedings of ACM Conference on Management of Data (SIGMOD), 2027.</div>
+</div>
+
+<div class="pub-item">
   <div class="pub-authors">Hui Li, Shiyuan Deng, Xiao Yan, <strong>Shangqi Lu</strong>, and James Cheng.</div>
   <div class="pub-title">DRIP: Cracking the Proximity Graph Index for Vector Similarity Search.</div>
   <div class="pub-venue">To appear in International Conference on Very Large Data Bases (VLDB), 2027.</div>
